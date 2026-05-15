@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Text Repetition Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Text Repetition Generator</h1>
+    
+
+    <textarea 
+      id="textInput" 
+      placeholder="Enter word or sentence">
+    </textarea>
+
+    <input 
+      type="number" 
+      id="repeatCount" 
+      placeholder="How many times?"
+      min="1">
+
+    <div class="buttons">
+      <button id="generateBtn">Generate</button>
+      
+    </div>
+
+    <textarea 
+      id="output" 
+      readonly
+      placeholder="Output will appear here">
+    </textarea>
+
+    <button id="copyBtn">Copy</button>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
